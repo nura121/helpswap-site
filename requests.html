@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нужна помощь - HelpSwap</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Help<span>Swap</span></a>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="requests.html" class="active-link">Нужна помощь</a>
+                <a href="offers.html">Могу помочь</a>
+                <a href="how-it-works.html">Как это работает</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="contact.html">Контакты</a>
+                <a href="register.html" class="btn btn-primary">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <h1 class="mb-4">Кому нужна помощь</h1>
+
+            <!-- Filters -->
+            <div class="filters mb-4">
+                <div class="filter-group">
+                    <select>
+                        <option value="">Все города</option>
+                        <option value="moscow">Москва</option>
+                        <option value="spb">Санкт-Петербург</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <select>
+                        <option value="">Все категории</option>
+                        <option value="repair">Ремонт</option>
+                        <option value="it">IT / Web</option>
+                        <option value="education">Обучение</option>
+                        <option value="transport">Доставка</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <select>
+                        <option value="newest">Сначала новые</option>
+                        <option value="oldest">Сначала старые</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary">Применить</button>
+            </div>
+
+            <!-- Requests List -->
+            <div class="grid-3">
+                <!-- Item 1 -->
+                <div class="card request-card">
+                    <div class="card-header">
+                        <span class="badge category-badge">Ремонт</span>
+                        <span class="date">Сегодня</span>
+                    </div>
+                    <h3>Починить кран на кухне</h3>
+                    <p>Течет кран, нужны инструменты и руки. Взамен могу помочь с переводами (Английский C1).</p>
+                    <div class="card-footer">
+                        <div class="user-mini">
+                            <div class="avatar-circle">А</div>
+                            <span>Антон, Москва</span>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-sm">Откликнуться</a>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="card request-card">
+                    <div class="card-header">
+                        <span class="badge category-badge">IT / Web</span>
+                        <span class="date">Вчера</span>
+                    </div>
+                    <h3>Нужен логотип для кофейни</h3>
+                    <p>Открываю точку кофе с собой. Нужен простой лого. Взамен — абонемент на кофе или помощь с
+                        бухгалтерией.</p>
+                    <div class="card-footer">
+                        <div class="user-mini">
+                            <div class="avatar-circle" style="background: #FF6B6B;">Е</div>
+                            <span>Елена, СПб</span>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-sm">Откликнуться</a>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="card request-card">
+                    <div class="card-header">
+                        <span class="badge category-badge">Доставка</span>
+                        <span class="date">2 дня назад</span>
+                    </div>
+                    <h3>Перевезти диван</h3>
+                    <p>Нужна помощь с перевозкой дивана в соседний район. Есть Газель? Взамен настрою рекламу в
+                        соцсетях.</p>
+                    <div class="card-footer">
+                        <div class="user-mini">
+                            <div class="avatar-circle" style="background: #4ECDC4;">М</div>
+                            <span>Максим, Москва</span>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-sm">Откликнуться</a>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="card request-card">
+                    <div class="card-header">
+                        <span class="badge category-badge">Обучение</span>
+                        <span class="date">3 дня назад</span>
+                    </div>
+                    <h3>Научиться играть на гитаре</h3>
+                    <p>Мечтаю сыграть Цоя. Нужен наставник. Взамен могу сделать крутой массаж (есть сертификат).</p>
+                    <div class="card-footer">
+                        <div class="user-mini">
+                            <div class="avatar-circle" style="background: #FFE66D; color: #333;">О</div>
+                            <span>Ольга, Казань</span>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-sm">Откликнуться</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 HelpSwap. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        .active-link {
+            color: var(--primary) !important;
+        }
+
+        .filters {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            background: var(--light-gray);
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .filter-group select {
+            padding: 10px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            min-width: 150px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .category-badge {
+            background: rgba(46, 137, 255, 0.1);
+            color: var(--primary);
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .date {
+            font-size: 0.8rem;
+            color: #999;
+        }
+
+        .card-footer {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid var(--light-gray);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .user-mini {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .avatar-circle {
+            width: 30px;
+            height: 30px;
+            background: var(--secondary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+        }
+
+        .btn-sm {
+            padding: 8px 16px;
+            font-size: 0.9rem;
+        }
+    </style>
+</body>
+
+</html>

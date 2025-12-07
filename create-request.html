@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создать запрос - HelpSwap</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Help<span>Swap</span></a>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="requests.html">Нужна помощь</a>
+                <a href="offers.html">Могу помочь</a>
+                <a href="how-it-works.html">Как это работает</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="contact.html">Контакты</a>
+                <a href="register.html" class="btn btn-primary">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="form-container">
+                <h1 class="text-center mb-4">Создать запрос</h1>
+                <p class="text-center mb-4">Опишите, какая помощь вам нужна, и что вы можете предложить взамен.</p>
+
+                <form>
+                    <div class="form-group">
+                        <label>Заголовок (Кратко о проблеме)</label>
+                        <input type="text" placeholder="Например: Починить кран на кухне" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Категория</label>
+                        <select required>
+                            <option value="">Выберите категорию</option>
+                            <option value="repair">Ремонт</option>
+                            <option value="it">IT / Web</option>
+                            <option value="education">Обучение</option>
+                            <option value="transport">Доставка</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Описание (Подробности)</label>
+                        <textarea rows="5" placeholder="Опишите детали задачи..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Что вы предлагаете взамен? (Ваши навыки)</label>
+                        <input type="text" placeholder="Например: Уроки английского, массаж, дизайн" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Город</label>
+                        <input type="text" placeholder="Ваш город" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Опубликовать запрос</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 HelpSwap. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .w-100 {
+            width: 100%;
+        }
+    </style>
+</body>
+
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Могу помочь - HelpSwap</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Help<span>Swap</span></a>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="requests.html">Нужна помощь</a>
+                <a href="offers.html" class="active-link">Могу помочь</a>
+                <a href="how-it-works.html">Как это работает</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="contact.html">Контакты</a>
+                <a href="register.html" class="btn btn-primary">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <h1 class="mb-4">Люди, готовые помочь</h1>
+
+            <!-- Filters (Simplified for visual consistency) -->
+            <div class="filters mb-4">
+                <div class="filter-group">
+                    <input type="text" placeholder="Поиск по навыку..."
+                        style="padding: 10px; border: 1px solid var(--border); border-radius: 6px;">
+                </div>
+                <button class="btn btn-primary">Найти</button>
+            </div>
+
+            <!-- Offers List -->
+            <div class="grid-3">
+                <!-- User 1 -->
+                <div class="card offer-card">
+                    <div class="offer-header">
+                        <div class="avatar-large">И</div>
+                        <div>
+                            <h3>Иван Петров</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(12 отзывов)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-tag">Веб-разработка</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Настройка ПК</span>
+                    </div>
+                    <p>Fullstack разработчик. Могу сделать сайт, настроить сервер или помочь с кодом. Ищу помощь с
+                        ремонтом авто.</p>
+                    <a href="#" class="btn btn-primary w-100 mt-2">Связаться</a>
+                </div>
+
+                <!-- User 2 -->
+                <div class="card offer-card">
+                    <div class="offer-header">
+                        <div class="avatar-large" style="background: #FF6B6B;">А</div>
+                        <div>
+                            <h3>Анна Смирнова</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(8 отзывов)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-tag">Английский</span>
+                        <span class="skill-tag">Переводы</span>
+                        <span class="skill-tag">Копирайтинг</span>
+                    </div>
+                    <p>Преподаватель английского со стажем 5 лет. Помогу подтянуть язык. Интересует помощь с переездом.
+                    </p>
+                    <a href="#" class="btn btn-primary w-100 mt-2">Связаться</a>
+                </div>
+
+                <!-- User 3 -->
+                <div class="card offer-card">
+                    <div class="offer-header">
+                        <div class="avatar-large" style="background: #4ECDC4;">С</div>
+                        <div>
+                            <h3>Сергей Волков</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(25 отзывов)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-tag">Сантехника</span>
+                        <span class="skill-tag">Электрика</span>
+                        <span class="skill-tag">Муж на час</span>
+                    </div>
+                    <p>Мастер на все руки. Починю всё, что сломалось. Ищу помощь в создании логотипа.</p>
+                    <a href="#" class="btn btn-primary w-100 mt-2">Связаться</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 HelpSwap. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        .active-link {
+            color: var(--primary) !important;
+        }
+
+        .filters {
+            background: var(--light-gray);
+            padding: 20px;
+            border-radius: 8px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .offer-header {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .avatar-large {
+            width: 60px;
+            height: 60px;
+            background: var(--secondary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .rating {
+            color: #FFD700;
+            font-size: 0.9rem;
+        }
+
+        .rating span {
+            color: #999;
+            margin-left: 5px;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .skill-tag {
+            background: var(--light-gray);
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            color: var(--text-main);
+        }
+
+        .w-100 {
+            width: 100%;
+        }
+
+        .mt-2 {
+            margin-top: 1rem;
+        }
+    </style>
+</body>
+
+</html>

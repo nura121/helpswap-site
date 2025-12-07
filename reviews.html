@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы и истории - HelpSwap</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Help<span>Swap</span></a>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="requests.html">Нужна помощь</a>
+                <a href="offers.html">Могу помочь</a>
+                <a href="how-it-works.html">Как это работает</a>
+                <a href="reviews.html" class="active-link">Отзывы</a>
+                <a href="contact.html">Контакты</a>
+                <a href="register.html" class="btn btn-primary">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <h1 class="text-center mb-4">Истории успеха</h1>
+            <p class="text-center mb-4">Реальные истории людей, которые нашли помощь на HelpSwap.</p>
+
+            <div class="grid-3">
+                <div class="card review-card">
+                    <div class="review-header">
+                        <div class="avatar-circle">А</div>
+                        <div>
+                            <h4>Анна К.</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">«Я не могла позволить себе дорогого репетитора по математике для сына. Нашла
+                        здесь студента, которому нужна была помощь с выгулом собаки. Идеальный бартер! Сын подтянул
+                        оценки, а пес доволен.»</p>
+                    <div class="review-footer">
+                        <span>Обмен: Обучение ↔ Выгул собак</span>
+                    </div>
+                </div>
+
+                <div class="card review-card">
+                    <div class="review-header">
+                        <div class="avatar-circle" style="background: #FF6B6B;">Д</div>
+                        <div>
+                            <h4>Дмитрий В.</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">«Срочно нужно было перевезти вещи, но денег было в обрез. Нашел парня с
+                        фургоном, которому нужно было настроить Wi-Fi и принтер в офисе. Сделали все за один день. Очень
+                        удобно!»</p>
+                    <div class="review-footer">
+                        <span>Обмен: Переезд ↔ IT помощь</span>
+                    </div>
+                </div>
+
+                <div class="card review-card">
+                    <div class="review-header">
+                        <div class="avatar-circle" style="background: #4ECDC4;">О</div>
+                        <div>
+                            <h4>Ольга М.</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">«Я начинающий фотограф, мне нужно было портфолио. Предложила бесплатную
+                        фотосессию взамен на макияж и прическу от стилиста. Получились шикарные кадры для нас обеих.»
+                    </p>
+                    <div class="review-footer">
+                        <span>Обмен: Фото ↔ Красота</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 HelpSwap. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        .active-link {
+            color: var(--primary) !important;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .review-header {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .avatar-circle {
+            width: 50px;
+            height: 50px;
+            background: var(--secondary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .rating {
+            color: #FFD700;
+            font-size: 0.8rem;
+        }
+
+        .review-text {
+            font-style: italic;
+            color: var(--text-main);
+            margin-bottom: 20px;
+        }
+
+        .review-footer {
+            font-size: 0.85rem;
+            color: var(--primary);
+            font-weight: 600;
+            border-top: 1px solid var(--light-gray);
+            padding-top: 10px;
+        }
+    </style>
+</body>
+
+</html>

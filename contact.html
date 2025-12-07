@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты и FAQ - HelpSwap</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Help<span>Swap</span></a>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="requests.html">Нужна помощь</a>
+                <a href="offers.html">Могу помочь</a>
+                <a href="how-it-works.html">Как это работает</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="contact.html" class="active-link">Контакты</a>
+                <a href="register.html" class="btn btn-primary">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="grid-2">
+                <!-- Contacts -->
+                <div>
+                    <h1 class="mb-4">Свяжитесь с нами</h1>
+                    <p class="mb-4">Есть вопросы или предложения? Мы всегда рады помочь!</p>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>support@helpswap.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+7 (999) 123-45-67</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>г. Москва, ул. Примерная, д. 10</span>
+                    </div>
+
+                    <div class="social-links mt-4">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- FAQ -->
+                <div>
+                    <h2 class="mb-4">Частые вопросы (FAQ)</h2>
+
+                    <div class="faq-item">
+                        <div class="faq-question">Это действительно бесплатно?</div>
+                        <div class="faq-answer">Да, наш сервис полностью бесплатный. Вы платите только своими навыками и
+                            временем.</div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">Как гарантируется безопасность?</div>
+                        <div class="faq-answer">Мы проверяем профили пользователей и используем систему отзывов.
+                            Рекомендуем встречаться в людных местах и обсуждать детали заранее.</div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">Что если мне не понравится услуга?</div>
+                        <div class="faq-answer">Вы можете оставить честный отзыв и обратиться в поддержку. Мы стараемся
+                            решать конфликты справедливо.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 HelpSwap. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple accordion for FAQ
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                const answer = item.nextElementSibling;
+                answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+            });
+        });
+    </script>
+    <style>
+        .active-link {
+            color: var(--primary) !important;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 60px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .contact-item i {
+            color: var(--primary);
+            width: 24px;
+            text-align: center;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .social-links a {
+            font-size: 1.5rem;
+            color: var(--secondary);
+        }
+
+        .social-links a:hover {
+            color: var(--primary);
+        }
+
+        .faq-item {
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 15px;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            cursor: pointer;
+            position: relative;
+            padding-right: 20px;
+        }
+
+        .faq-question::after {
+            content: '+';
+            position: absolute;
+            right: 0;
+            top: 0;
+            color: var(--primary);
+        }
+
+        .faq-answer {
+            display: none;
+            margin-top: 10px;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .mt-4 {
+            margin-top: 2rem;
+        }
+    </style>
+</body>
+
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Как это работает - HelpSwap</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Help<span>Swap</span></a>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="requests.html">Нужна помощь</a>
+                <a href="offers.html">Могу помочь</a>
+                <a href="how-it-works.html" class="active-link">Как это работает</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="contact.html">Контакты</a>
+                <a href="register.html" class="btn btn-primary">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <h1 class="text-center mb-4">Как работает HelpSwap?</h1>
+            <p class="text-center mb-4" style="max-width: 600px; margin: 0 auto 40px;">Мы создали простую и безопасную
+                платформу для обмена навыками. Вот как это работает:</p>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Создайте профиль</h3>
+                    <p>Расскажите о себе и своих навыках. Чем подробнее профиль, тем больше доверия.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Найдите или предложите</h3>
+                    <p>Опубликуйте запрос о помощи или откликнитесь на чужую просьбу в каталоге.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Договоритесь</h3>
+                    <p>Обсудите детали в чате. Договоритесь о времени и условиях обмена.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Обменяйтесь помощью</h3>
+                    <p>Выполните договоренности и оставьте друг другу честные отзывы.</p>
+                </div>
+            </div>
+
+            <div class="safety-section mt-5">
+                <h2 class="text-center mb-4">Безопасность и доверие</h2>
+                <div class="grid-3">
+                    <div class="card text-center">
+                        <i class="fas fa-user-check fa-2x mb-2" style="color: var(--success);"></i>
+                        <h4>Проверенные пользователи</h4>
+                        <p>Мы проверяем профили и соцсети участников.</p>
+                    </div>
+                    <div class="card text-center">
+                        <i class="fas fa-star fa-2x mb-2" style="color: #FFD700;"></i>
+                        <h4>Честные отзывы</h4>
+                        <p>Рейтинг строится только на реальных обменах.</p>
+                    </div>
+                    <div class="card text-center">
+                        <i class="fas fa-shield-alt fa-2x mb-2" style="color: var(--primary);"></i>
+                        <h4>Поддержка 24/7</h4>
+                        <p>Мы всегда готовы помочь в спорных ситуациях.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 HelpSwap. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        .active-link {
+            color: var(--primary) !important;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .step-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            position: relative;
+            border: 1px solid var(--border);
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+
+        .mt-5 {
+            margin-top: 4rem;
+        }
+    </style>
+</body>
+
+</html>
